@@ -8,7 +8,7 @@ Por medio del problema planteado en un tiempo estipulado, los diferentes grupos 
 ## Calendario del proyecto
 El calendario gestiona los detalles creados dentro del horario de trabajo para que coincidan con las fechas especificadas por el ingeniero en el tiempo estimulado.
 
-![](https://i.ibb.co/Rgsfx7c/Whats-App-Image-2021-10-04-at-9-17-22-PM.jpg)
+![](https://i.ibb.co/JnWV6YV/Whats-App-Image-2021-10-04-at-9-34-49-PM.jpg)
 
 ## Planificación del proyecto
 ***
