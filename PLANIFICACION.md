@@ -15,8 +15,6 @@ El calendario gestiona los detalles creados dentro del horario de trabajo para q
 ### Diario de Ejecución
 A continuación, se muestra una lista de las actividades para la elaboración del sistema, que incluyen etapas del proyecto según el proceso. La siguiente figura ilustra este proceso. 
 
-![](https://i.ibb.co/BrKBTpk/Whats-App-Image-2021-06-13-at-12-52-26-AM.jpg)
-
-![](https://i.ibb.co/C7Ynyb6/Whats-App-Image-2021-06-13-at-12-53-23-AM.jpg)
+![](https://i.ibb.co/vqCrBnS/Whats-App-Image-2021-10-04-at-9-25-38-PM.jpg)
 
 [Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/8#issuecomment-860271291)
