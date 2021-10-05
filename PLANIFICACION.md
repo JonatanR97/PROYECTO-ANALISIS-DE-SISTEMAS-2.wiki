@@ -17,4 +17,4 @@ A continuación, se muestra una lista de las actividades para la elaboración de
 
 ![](https://i.ibb.co/vqCrBnS/Whats-App-Image-2021-10-04-at-9-25-38-PM.jpg)
 
-[Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/EXAMEN-FINAL-ANALISIS-DE-SISTEMAS/issues/8#issuecomment-860271291)
+[Link lo Direcciona a la actividad especifica para descargar archivo.](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/issues/1#issuecomment-932859992)
