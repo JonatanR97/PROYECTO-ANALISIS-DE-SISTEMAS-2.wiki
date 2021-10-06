@@ -17,7 +17,7 @@ Se requiere realizar un sistema para un punto de venta el cual pueda, registrar 
    usuarios)
 
 ***
-# Recursos Utilizados
+# Recursos a Utilizar
 1. PHP
 2. MySQL
 3. Visual Studio Code
