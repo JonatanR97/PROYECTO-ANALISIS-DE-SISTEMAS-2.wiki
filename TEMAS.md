@@ -1,13 +1,9 @@
 
 ***
 # Método Run 
-
 # Arquitectura en capas 
-
 # Diseño ui 
-
-# Estructura de Microservicios☑ 
-
+# Estructura de Microservicios
 # Estrategias de Prueba de Software
    ## -Pruebas
    ## -Plantillas 
