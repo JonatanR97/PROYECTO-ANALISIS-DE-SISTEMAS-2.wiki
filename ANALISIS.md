@@ -27,3 +27,37 @@ El sistema debe incluir lo siguiente:
 ## Resumen
 En estos tiempos la información se maneja de una forma rápida y confiable, por lo cual tener herramientas que ofrezcan estas dos cualidades se hacen más indispensables, es por esto que los sistemas web son cada día más necesarios para empresarios, comerciantes y para el público en general.
 Como un aporte más presentamos una un sistema para gestión de inventario que le permita al público en general realizar sus pedidos desde su hogar o desde cualquier parte de la ciudad capital o cualquiera de los diferentes departamentos del país, teniendo como única exigencia que los usuarios se encuentren registrados en la base de datos para datos de las compras he información.
+
+# VISTA GENERAL DEL PROYECTO
+## Objetivo 
+Desarrollar un sistema que satisfaga las necesidades al usuario y en el que podamos realizar un seguimiento de la correcta gestión de inventario con el fin de crear orden y facilitar la gestión de los usuarios que serán los encargados de ser beneficiados con dicho sistema.
+
+## Suposiciones y restricciones
+### Suposiciones:
+1. 	Capacitar a los administradores para el manejo correcto del sistema y que su uso sea lo más descifrable para el buen manejo del sistema.
+1. 	La información almacenada del sistema será totalmente resguardada por el sistema para poder esquivar el rapto de información y la huida de datos.
+1. 	El sistema será proceso eficiente en la gestión para la liga nacional.
+
+ 
+### Restricciones:
+1. 	Solo los administradores pueden realizar cambios.
+1. 	Solo los administradores pueden acceder a la información de la base de datos.
+ 
+## ENTREGABLES DEL PROYECTO
+### Fase 1
+1. 	Calendarios de trabajo
+1. 	Manual de usuario
+1. 	Documento del software
+1. 	Presupuesto al Usuario
+### Fase 2
+1. 	Recopilación de información.
+1. 	Especificaciones de los diagramas.
+### Fase 3
+1. 	Presentación de los nuevos avances del software.
+1. 	Desarrollo de la base de datos.
+1. 	Verificación del sistema en el caso de que se presente fallas y modificaciones.
+
+## Evolución del plan del software
+El plan del desarrollo del sistema se revisará semanalmente testeando y verificando la integridad de la base de datos y ver si el software necesita cambios y modificaciones.
+Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
+
