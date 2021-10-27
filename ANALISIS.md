@@ -160,7 +160,7 @@ Es un patrón de arquitectura de software que separa los datos de una aplicació
 
 ![](https://i.ibb.co/5vt1TGc/Whats-App-Image-2021-10-26-at-8-49-59-PM.jpg)
 
-![](https://i.ibb.co/5vt1TGc/Whats-App-Image-2021-10-26-at-8-49-59-PM.jpg)
+![](https://i.ibb.co/fHv8DCj/Imagen6.png)
 
 ![](https://i.ibb.co/ZfzvQzg/Whats-App-Image-2021-10-26-at-8-53-54-PM.jpg)
 
