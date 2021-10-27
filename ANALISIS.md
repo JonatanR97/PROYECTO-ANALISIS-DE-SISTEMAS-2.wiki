@@ -101,37 +101,44 @@ Muestras del Diseño implementado en el sistema.
 En esta sección se definen brevemente las tecnologías a utilizar durante el proceso de desarrollo del proyecto.
 ### PHP: 
 Es la sigla que representa Hypertext Pre-Processor. Es un lenguaje gratuito y multiplataforma para programar script del lado del servidor, que se incrustan en el código
+![](https://i1.wp.com/unaaldia.hispasec.com/wp-content/uploads/2019/09/Captura-de-pantalla-de-2019-09-07-04-06-35.png?fit=983%2C633&ssl=1)
 
 ### HTML: 
 Es la sigla que representa HyperText Markup Language. Es un lenguaje de marcado que permite la elaboración de páginas webs.
+![](https://www.agentur-kreativdenker.de/wp-content/uploads/2020/10/Was-ist-HTML-5.jpg)
 
 ### JavaScript: 
 Es un lenguaje de programación interpretado, se utiliza principalmente en el cliente, implementado como parte de un navegador web permitiendo mejoras en la interfaz de usuario y páginas web dinámicas.
+![](https://www.cursosgis.com/wp-content/uploads/1-52.jpg)
 
 ### CSS: 
 Es la sigla que representa Cascading Style Sheet. Es un lenguaje de hojas de estilos creado para controlar el aspecto o presentación de los documentos electrónicos definidos con HTML y XHTML. CSS es la mejor forma de separar los contenidos, su presentación y es imprescindible para crear páginas web complejas.
+![](https://wwwhatsnew.com/wp-content/uploads/2021/01/aprender-css.jpg)
 
-### SQL: 
-Es la sigla que representa Structured Query Language. Es un lenguaje diseñado para gestionar bases de datos relacionales mediante consultas y sentencias de ejecución.
 
 ## Herramientas
 En esta sección se definen brevemente las herramientas a utilizar durante el proceso de desarrollo del proyecto.
 
 ### Visual Studio Code:
- es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código.
+Es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código.
+![](https://www.softzone.es/app/uploads-softzone.es/2021/04/Programacion-Visual-Studio.jpg)
 
 ### MySQL Workbench:
- Es un software gratuito distribuido por Oracle Corporation.
+Es un software gratuito distribuido por Oracle Corporation.
 Permite la gestión e implementación de un servidor local de base de datos MySQL que servirá para la fase de pruebas.
+![](https://i.ytimg.com/vi/-GnKwwc4KSA/maxresdefault.jpg)
 
 ### MySQL: 
 Es sistema de gestión de base de datos relacional gratuito que es distribuido y mantenido por Oracle.
+![](https://espaciotecnologico.co/wp-content/uploads/2021/08/comandos-utiles-de-mysql-server.jpg)
 
 ### PhpMyAdmin:
- Es una plataforma gratuita y multiplataforma para la gestión de base de datos MySQL. Será utilizado para la implementación de base de datos remota.
+Es una plataforma gratuita y multiplataforma para la gestión de base de datos MySQL. Será utilizado para la implementación de base de datos remota.
+![](https://www.coriaweb.hosting/wp-content/uploads/2016/06/logo-og.png)
 
 ### Bootstrap:
- es una biblioteca multiplataforma o conjunto de herramientas de código abierto para diseño de sitios y aplicaciones web.
+Es una biblioteca multiplataforma o conjunto de herramientas de código abierto para diseño de sitios y aplicaciones web.
+![](http://miracomohacerlo.com/wp-content/uploads/2021/02/bootstrap-illustration.jpg)
 
 La capa de servicios de presentación es responsable de:
 1. •	Obtener información de usuario.
@@ -145,7 +152,7 @@ La capa de servicios de presentación es responsable de:
 **********************DIAGRAMAS DE FLUJO AQUI**************************
 
 ## Modelo Vista Controlador: 
-es un patrón de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario y la lógica de control en tres componentes distintos:
+Es un patrón de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario y la lógica de control en tres componentes distintos:
 1. •	Modelo: datos.
 1. •	Vista: muestra la información del modelo al usuario.
 1. •	Controlador: gestiona las entradas del usuario e implementa la lógica de la
