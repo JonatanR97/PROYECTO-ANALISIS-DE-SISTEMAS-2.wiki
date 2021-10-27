@@ -63,18 +63,25 @@ Se verifica la integridad del proyecto para poder refinar detalles del ya mencio
 
 # ARQUITECTURA EN CAPAS (2, 3 Y N)
 Los principales beneficios del estilo de arquitectura basado en capas son:
-1. •	Abstracción. Las capas permiten cambios que se realicen en un nivel abstracto. Usted puede incrementar o disminuir el nivel de abstracción usado en cada capa de la “pila” jerárquica.
+1. •	Abstracción. Las capas permiten cambios que se realicen en un nivel abstracto. Usted puede incrementar o disminuir el nivel de abstracción usado 
+       en cada capa de la “pila” jerárquica.
 1. •	Aislamiento. El estilo de arquitectura de capas permite asilar los cambios en tecnologías a ciertas capas para reducir el impacto en el sistema total.
 1. •	Rendimiento. Distribuir las capas entre múltiples sistemas (físicos) puede incrementar la escalabilidad, la tolerancia a fallos y el rendimiento.
-1. •	Mejoras en Pruebas. La capacidad de realizar pruebas se beneficia de tener unas interfaces bien definidas para cada capa, así como de la habilidad para cambiar a diferentes implementaciones de las interfaces de cada capa.
-1. •	Independencia. El estilo de arquitectura basado en capas el requerimiento de considerar el hardware y los problemas de instalación, así como las dependencias de interfaces externas.
+1. •	Mejoras en Pruebas. La capacidad de realizar pruebas se beneficia de tener unas interfaces bien definidas para cada capa, así como de la 
+        habilidad para cambiar a diferentes implementaciones de las interfaces de cada capa.
+1. •	Independencia. El estilo de arquitectura basado en capas el requerimiento de considerar el hardware y los problemas de instalación, así como las 
+        dependencias de interfaces externas.
 
 ## Información:
 1. 	De las ventas se requiere poder ver las ventas realizadas y ejecutar una nueva venta
-1. 	En un apartado de productos se solicita registrador un nuevo producto y poder ver los registros de los productos (también en este apartado se pueda eliminar, actualizar y editar)
-1. 	Se requiere registrar nuevos clientes, también poder ver los clientes que ya fueron registrados (en este apartado se debe poder editar y eliminar los clientes)
-1. 	Se solicita poder registrar proveedores, también que se pueda observar los proveedores que se encuentran en el sistema (se debe de poder editar y eliminar)
-1. 	Se debe de poder registrar usuarios, y de ello se debe poder ver los usuarios que se registraron (De ellos se debe de poder editar y eliminar usuarios)
+1. 	En un apartado de productos se solicita registrador un nuevo producto y poder ver los registros de los productos (también en este apartado se 
+        pueda eliminar, actualizar y editar)
+1. 	Se requiere registrar nuevos clientes, también poder ver los clientes que ya fueron registrados (en este apartado se debe poder editar y eliminar 
+        los clientes)
+1. 	Se solicita poder registrar proveedores, también que se pueda observar los proveedores que se encuentran en el sistema (se debe de poder editar y 
+        eliminar)
+1. 	Se debe de poder registrar usuarios, y de ello se debe poder ver los usuarios que se registraron (De ellos se debe de poder editar y eliminar 
+        usuarios)
 
 ## Logística de presentación
 Aquí se muestro la presentación logística del software a desarrollar, es decir todas las formas, del sistema o menús de dialogo, con los cuales interactúa el usuario. 
@@ -92,29 +99,39 @@ Muestras del Diseño implementado en el sistema.
 
 ## Tecnologías
 En esta sección se definen brevemente las tecnologías a utilizar durante el proceso de desarrollo del proyecto.
-### PHP: Es la sigla que representa Hypertext Pre-Processor. Es un lenguaje gratuito y multiplataforma para programar script del lado del servidor, que se incrustan en el código
+### PHP: 
+Es la sigla que representa Hypertext Pre-Processor. Es un lenguaje gratuito y multiplataforma para programar script del lado del servidor, que se incrustan en el código
 
-### HTML: Es la sigla que representa HyperText Markup Language. Es un lenguaje de marcado que permite la elaboración de páginas webs.
+### HTML: 
+Es la sigla que representa HyperText Markup Language. Es un lenguaje de marcado que permite la elaboración de páginas webs.
 
-### JavaScript: Es un lenguaje de programación interpretado, se utiliza principalmente en el cliente, implementado como parte de un navegador web permitiendo mejoras en la interfaz de usuario y páginas web dinámicas.
+### JavaScript: 
+Es un lenguaje de programación interpretado, se utiliza principalmente en el cliente, implementado como parte de un navegador web permitiendo mejoras en la interfaz de usuario y páginas web dinámicas.
 
-### CSS: Es la sigla que representa Cascading Style Sheet. Es un lenguaje de hojas de estilos creado para controlar el aspecto o presentación de los documentos electrónicos definidos con HTML y XHTML. CSS es la mejor forma de separar los contenidos, su presentación y es imprescindible para crear páginas web complejas.
+### CSS: 
+Es la sigla que representa Cascading Style Sheet. Es un lenguaje de hojas de estilos creado para controlar el aspecto o presentación de los documentos electrónicos definidos con HTML y XHTML. CSS es la mejor forma de separar los contenidos, su presentación y es imprescindible para crear páginas web complejas.
 
-### SQL: Es la sigla que representa Structured Query Language. Es un lenguaje diseñado para gestionar bases de datos relacionales mediante consultas y sentencias de ejecución.
+### SQL: 
+Es la sigla que representa Structured Query Language. Es un lenguaje diseñado para gestionar bases de datos relacionales mediante consultas y sentencias de ejecución.
 
 ## Herramientas
 En esta sección se definen brevemente las herramientas a utilizar durante el proceso de desarrollo del proyecto.
 
-### Visual Studio Code: es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código.
+### Visual Studio Code:
+ es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código.
 
-### MySQL Workbench: Es un software gratuito distribuido por Oracle Corporation.
+### MySQL Workbench:
+ Es un software gratuito distribuido por Oracle Corporation.
 Permite la gestión e implementación de un servidor local de base de datos MySQL que servirá para la fase de pruebas.
 
-### MySQL: Es sistema de gestión de base de datos relacional gratuito que es distribuido y mantenido por Oracle.
+### MySQL: 
+Es sistema de gestión de base de datos relacional gratuito que es distribuido y mantenido por Oracle.
 
-### PhpMyAdmin: Es una plataforma gratuita y multiplataforma para la gestión de base de datos MySQL. Será utilizado para la implementación de base de datos remota.
+### PhpMyAdmin:
+ Es una plataforma gratuita y multiplataforma para la gestión de base de datos MySQL. Será utilizado para la implementación de base de datos remota.
 
-### Bootstrap: es una biblioteca multiplataforma o conjunto de herramientas de código abierto para diseño de sitios y aplicaciones web.
+### Bootstrap:
+ es una biblioteca multiplataforma o conjunto de herramientas de código abierto para diseño de sitios y aplicaciones web.
 
 La capa de servicios de presentación es responsable de:
 1. •	Obtener información de usuario.
@@ -127,7 +144,8 @@ La capa de servicios de presentación es responsable de:
 
 **********************DIAGRAMAS DE FLUJO AQUI**************************
 
-## Modelo Vista Controlador: es un patrón de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario y la lógica de control en tres componentes distintos:
+## Modelo Vista Controlador: 
+es un patrón de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario y la lógica de control en tres componentes distintos:
 1. •	Modelo: datos.
 1. •	Vista: muestra la información del modelo al usuario.
 1. •	Controlador: gestiona las entradas del usuario e implementa la lógica de la
