@@ -221,6 +221,10 @@ Esta es la encargada de procesar y validar las reglas del negocio, actúa como u
 
 Esta capa incluye bases de datos y programas que maneja la lectura y escritura sobre las mismas. En esta capa es donde se deben definir los métodos de acceso y políticas de seguridad utilizadas sobre los datos.
 
+### Sistemas de Información
+Es el conjunto formal de procesos que, operando sobre una colección de datos estructurada de acuerdo con las necesidades de una empresa, recopila, elabora y distribuye la información necesaria para la operación de dicha empresa y para las actividades de dirección y control correspondientes, apoyando, al menos en parte, los procesos de toma de decisiones necesarios para desempeñar las funciones de negocio de la empresa de acuerdo con su estrategia.
+![](https://i.ibb.co/4fYnc91/Imagen7.png)
+
 ### El nivel de servicios de datos es responsable de:
 1. •	Almacenar los datos 
 1. •	Recuperar los datos
