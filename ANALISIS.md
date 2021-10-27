@@ -61,3 +61,26 @@ Desarrollar un sistema que satisfaga las necesidades al usuario y en el que poda
 El plan del desarrollo del sistema se revisará semanalmente testeando y verificando la integridad de la base de datos y ver si el software necesita cambios y modificaciones.
 Se verifica la integridad del proyecto para poder refinar detalles del ya mencionado programa.
 
+# ARQUITECTURA EN CAPAS (2, 3 Y N)
+Los principales beneficios del estilo de arquitectura basado en capas son:
+1. •	Abstracción. Las capas permiten cambios que se realicen en un nivel abstracto. Usted puede incrementar o disminuir el nivel de abstracción usado en cada capa de la “pila” jerárquica.
+1. •	Aislamiento. El estilo de arquitectura de capas permite asilar los cambios en tecnologías a ciertas capas para reducir el impacto en el sistema total.
+1. •	Rendimiento. Distribuir las capas entre múltiples sistemas (físicos) puede incrementar la escalabilidad, la tolerancia a fallos y el rendimiento.
+1. •	Mejoras en Pruebas. La capacidad de realizar pruebas se beneficia de tener unas interfaces bien definidas para cada capa, así como de la habilidad para cambiar a diferentes implementaciones de las interfaces de cada capa.
+1. •	Independencia. El estilo de arquitectura basado en capas el requerimiento de considerar el hardware y los problemas de instalación, así como las dependencias de interfaces externas.
+
+## Información:
+1. 	De las ventas se requiere poder ver las ventas realizadas y ejecutar una nueva venta
+1. 	En un apartado de productos se solicita registrador un nuevo producto y poder ver los registros de los productos (también en este apartado se pueda eliminar, actualizar y editar)
+1. 	Se requiere registrar nuevos clientes, también poder ver los clientes que ya fueron registrados (en este apartado se debe poder editar y eliminar los clientes)
+1. 	Se solicita poder registrar proveedores, también que se pueda observar los proveedores que se encuentran en el sistema (se debe de poder editar y eliminar)
+1. 	Se debe de poder registrar usuarios, y de ello se debe poder ver los usuarios que se registraron (De ellos se debe de poder editar y eliminar usuarios)
+
+## Logística de presentación
+Aquí se muestro la presentación logística del software a desarrollar, es decir todas las formas, del sistema o menús de dialogo, con los cuales interactúa el usuario. 
+Los servicios de presentación proporcionan la interfaz necesaria para presentar información y reunir datos. 
+Los servicios de presentación son identificados con la interfaz de usuario, residen en un programa ejecutable localizado en la estación de trabajo del usuario. Aun así, existen oportunidades para identificar servicios que residen en componentes separados.
+
+## Diseño UI
+El Diseño que se aplicará en el sistema será UI ya que las interfaces de la aplicación web, se estará ocupando css, y Bootstrap, para darle mejor vista a la aplicación y que el diseño de interfaz sea más dinámico y creativo para el usuario, y que se vea profesional.
+
