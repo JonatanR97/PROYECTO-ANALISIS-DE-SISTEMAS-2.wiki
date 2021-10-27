@@ -84,3 +84,4 @@ Los servicios de presentación son identificados con la interfaz de usuario, res
 ## Diseño UI
 El Diseño que se aplicará en el sistema será UI ya que las interfaces de la aplicación web, se estará ocupando css, y Bootstrap, para darle mejor vista a la aplicación y que el diseño de interfaz sea más dinámico y creativo para el usuario, y que se vea profesional.
 
+![](https://www.seoptimer.com/es/blog/wp-content/uploads/2020/06/uiux.png)
