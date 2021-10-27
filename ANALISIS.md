@@ -85,3 +85,180 @@ Los servicios de presentación son identificados con la interfaz de usuario, res
 El Diseño que se aplicará en el sistema será UI ya que las interfaces de la aplicación web, se estará ocupando css, y Bootstrap, para darle mejor vista a la aplicación y que el diseño de interfaz sea más dinámico y creativo para el usuario, y que se vea profesional.
 
 ![](https://www.seoptimer.com/es/blog/wp-content/uploads/2020/06/uiux.png)
+
+Muestras del Diseño implementado en el sistema.
+
+*********************** FOTOS DEL DISEÑO DEL SISTEMA*******************
+
+## Tecnologías
+En esta sección se definen brevemente las tecnologías a utilizar durante el proceso de desarrollo del proyecto.
+### PHP: Es la sigla que representa Hypertext Pre-Processor. Es un lenguaje gratuito y multiplataforma para programar script del lado del servidor, que se incrustan en el código
+
+### HTML: Es la sigla que representa HyperText Markup Language. Es un lenguaje de marcado que permite la elaboración de páginas webs.
+
+### JavaScript: Es un lenguaje de programación interpretado, se utiliza principalmente en el cliente, implementado como parte de un navegador web permitiendo mejoras en la interfaz de usuario y páginas web dinámicas.
+
+### CSS: Es la sigla que representa Cascading Style Sheet. Es un lenguaje de hojas de estilos creado para controlar el aspecto o presentación de los documentos electrónicos definidos con HTML y XHTML. CSS es la mejor forma de separar los contenidos, su presentación y es imprescindible para crear páginas web complejas.
+
+### SQL: Es la sigla que representa Structured Query Language. Es un lenguaje diseñado para gestionar bases de datos relacionales mediante consultas y sentencias de ejecución.
+
+## Herramientas
+En esta sección se definen brevemente las herramientas a utilizar durante el proceso de desarrollo del proyecto.
+
+### Visual Studio Code: es un editor de código fuente desarrollado por Microsoft para Windows, Linux y macOS. Incluye soporte para la depuración, control integrado de Git, resaltado de sintaxis, finalización inteligente de código, fragmentos y refactorización de código.
+
+### MySQL Workbench: Es un software gratuito distribuido por Oracle Corporation.
+Permite la gestión e implementación de un servidor local de base de datos MySQL que servirá para la fase de pruebas.
+
+### MySQL: Es sistema de gestión de base de datos relacional gratuito que es distribuido y mantenido por Oracle.
+
+### PhpMyAdmin: Es una plataforma gratuita y multiplataforma para la gestión de base de datos MySQL. Será utilizado para la implementación de base de datos remota.
+
+### Bootstrap: es una biblioteca multiplataforma o conjunto de herramientas de código abierto para diseño de sitios y aplicaciones web.
+
+La capa de servicios de presentación es responsable de:
+1. •	Obtener información de usuario.
+
+1. •	Enviar la información del usuario a los servicios de negocios para su procesamiento 
+
+1. •	Recibir los resultados del procesamiento de los servicios de negocios
+
+1. •	Presentar estos resultados al usuario
+
+**********************DIAGRAMAS DE FLUJO AQUI**************************
+
+## Modelo Vista Controlador: es un patrón de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario y la lógica de control en tres componentes distintos:
+1. •	Modelo: datos.
+1. •	Vista: muestra la información del modelo al usuario.
+1. •	Controlador: gestiona las entradas del usuario e implementa la lógica de la
+1. •	aplicación.
+
+![](https://i.ibb.co/5vt1TGc/Whats-App-Image-2021-10-26-at-8-49-59-PM.jpg)
+
+![](https://i.ibb.co/5vt1TGc/Whats-App-Image-2021-10-26-at-8-49-59-PM.jpg)
+
+![](https://i.ibb.co/ZfzvQzg/Whats-App-Image-2021-10-26-at-8-53-54-PM.jpg)
+
+
+## Logística de Negocio
+Presentación distribuida
+Se distribuye la interfaz entre el cliente y la plataforma servidora.
+La aplicación y los datos están ambos en el servidor. Similar a la arquitectura tradicional de un Host y Terminales. El PC se aprovecha solo para mejorar la interfaz gráfica del usuario.
+### Ventajas
+1. •	Revitaliza los sistemas antiguos.
+1. •	Bajo costo de desarrollo.
+1. •	No hay cambios en los sistemas existentes.
+
+### Desventajas
+1. 	El sistema sigue en el Host.
+1. 	No se aprovecha la GUI y/o LAN.
+1. 	La interfaz del usuario se mantiene en muchas plataformas. 
+
+## Presentación remota
+1. •	La interfaz para el usuario está completamente en el cliente.
+1. •	La aplicación y los datos están en el servidor.
+
+### Ventajas
+1. •	La interfaz del usuario aprovecha bien la GUI y la LAN.
+1. •	La aplicación aprovecha el Host.
+1. •	Adecuado para algunos tipos de aplicaciones de apoyo a la toma de decisiones.
+
+### Desventajas
+1. •	Las aplicaciones pueden ser complejas de desarrollar.
+1. •	Los programas de la aplicación siguen en el Host.
+1. •	El alto volumen de tráfico en la red puede hacer difícil la operación de aplicaciones muy pesadas.
+
+![](https://i.ibb.co/pbYzf3Q/Imagen1.png)
+
+## Capa de negocios
+Esta es la encargada de procesar y validar las reglas del negocio, actúa como un servidor para la capa de presentación y traslada las solicitudes de esta a la capa de datos actuando como cliente de esta. Así mismo también funciona de la misma manera de la forma inversa.
+
+![](https://i.ibb.co/84NDNsr/Imagen2.png)
+
+## Lógica distribuida
+1. •	La interfaz está en el usuario.
+1. •	La base de datos está en el servidor. 
+1. •	La lógica de la aplicación está distribuida entre el usuario y el servidor.
+
+### Ventajas
+1. •	Arquitectura más simple que puede manejar todo tipo de aplicaciones.
+1. •	Los programas del sistema pueden distribuirse al nodo más apropiado.
+1. •	Pueden utilizarse con sistemas existentes.
+
+### Desventajas
+1. •	Es difícil de diseñar.
+1. •	Difícil prueba y mantenimiento si los programas del cliente y el servidor están hechos en distintos lenguajes de programación.
+
+
+![](https://i.ibb.co/QkwHg03/Imagen3.png)
+
+## Capa de datos: Back end
+
+Esta capa incluye bases de datos y programas que maneja la lectura y escritura sobre las mismas. En esta capa es donde se deben definir los métodos de acceso y políticas de seguridad utilizadas sobre los datos.
+
+### El nivel de servicios de datos es responsable de:
+1. •	Almacenar los datos 
+1. •	Recuperar los datos
+1. •	Mantener los datos
+1. •	La integridad de los datos
+
+### Administración de datos remota
+1. •	En el cliente residen tanto la interfaz como los procesos de la aplicación.
+1. •	Las bases de datos están en el servidor.
+1. •	Es lo que comúnmente imaginamos como aplicación cliente servidor
+
+### Ventajas
+1. •	Configuración típica de la herramienta GUI 4GL.
+1. •	Muy adecuada para las aplicaciones de apoyo a las decisiones del usuario final.
+1. •	Fácil de desarrollar ya que los programas de aplicación no están distribuidos.
+1. •	Se descargan los programas del Host. 
+
+### Desventajas
+1. 	No maneja aplicaciones pesadas eficientemente.
+1. 	La totalidad de los datos viaja por la red, ya que no hay procesamiento que realice el Host.
+
+## Base de datos distribuida
+1. 	La interfaz, los procesos de la aplicación, y parte de los datos de la base de datos están en el cliente.
+1. 	El resto de los datos están en el servidor.
+
+### Ventajas
+1. 	Configuración soportada por herramientas GUI 4GL.
+1. 	Adecuada para las aplicaciones de apoyo al usuario final.
+1. 	Apoya acceso a datos almacenados en ambientes heterogéneos.
+1. 	Ubicación de los datos es transparente para la aplicación.
+
+
+### Desventajas
+1. 	No maneja aplicaciones grandes eficientemente.
+1. 	El acceso a la base de datos distribuida es dependiente del proveedor del software administrador de bases de datos.
+
+*********************MODELO ENTIDAD DE RELACION ****************************
+
+## Diseño interfaz web
+
+****************************DISEÑO DEL SISTEMA*********************************
+
+Donde cada bloque representa específicamente:
+
+****************************rEPRESENTACION DEL SISTEMA******************
+
+# ESTRUCTURA DE MICROSERVICIOS
+## Estructura del sistema 
+Es un software donde se llevará el registro de las ventas emitiendo de esa manera las facturas correspondientes, 
+A continuación, estructura de lo base de nuestro software:
+
+![](https://i.ibb.co/7G3Fgtd/Imagen4.png)
+
+## Estructura de sistema aplicándole arquitectura de microservicios:
+Cuando hablamos de microservicios decimos que es una aproximación para el desarrollo de software que consiste en construir una aplicación como un conjunto de pequeños servicios, los cuales se ejecutan en su propio proceso y se comunican con mecanismos ligeros.
+Es decir a la hora que de tener los servidores montados en un solo lugar se nos cae un servidor el sistema web queda paralizado, entonces ahí es donde entra la arquitectura de multiservicios aplicando y distribuyendo cada servidor y cada funcionalidad por aparte y siempre por medio de la base de datos aplicando cambios como registro, modificaciones, actualizaciones y eliminaciones, de esa manera si está distribuido cada cosa con su servidor por aparate se evita que a la hora de caer un servidor por ejemplo pagos, los demás servidores siguen trabajando normal, y los desarrolladores se enfocan solo donde está el problema, por eso en este análisis se toma en cuenta la importancia de los microservicios para nuestro software ya que de esa manera construimos una aplicación en conjuntos pequeños los cuales se ejecutan en sus propios procesos y se comunican con mecanismos ligeros por medio de todo los datos que se estarán almacenando en la base de datos.
+
+A continuación, miramos la estructura del sistema ya aplicándole la arquitectura de microservicios:
+
+![](https://i.ibb.co/km6PypD/Imagen5.png)
+
+Aquí podemos observar que nuestra sistema cuenta con varios servidores y cada uno de los servidores manejando diferentes procesos y siempre almacenándolos en nuestra base de datos y de esa manera estar comunicados, por ejemplo el usuario a través del servidor del área de ventas el puede entrar al inventario de bodega para realizar una Venta,  de esa manera también se lleva el registro en la base de dato de todo los movimientos que se hace y se maneja registros de las facturas emitidas, control de inventario, control de clientes, inventario en bodega.
+
+# Estrategias de pruebas de software
+
+
