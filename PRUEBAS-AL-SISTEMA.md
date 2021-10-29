@@ -1,7 +1,7 @@
 
 ***
 
-# PRUEBAS DE UNIDAD
+# ****PRUEBAS DE UNIDAD
 
 ***
 
@@ -20,7 +20,7 @@ RESULTADO DE PRUEBAS DE ARBOL PRINCIPAL
 
 ***
 
-# PRUEBAS DE VALIDACIÓN
+# ****PRUEBAS DE VALIDACIÓN
 
 ***
 
@@ -79,3 +79,10 @@ Prueba a eliminar
 Validación a prueba
 
 ![](https://i.ibb.co/Cvhhv3p/2021-10-28-26.png)
+
+
+***
+
+# ****PRUEBAS DE SISTEMA
+
+***
