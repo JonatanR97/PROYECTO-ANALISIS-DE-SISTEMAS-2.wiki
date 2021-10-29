@@ -94,8 +94,25 @@ El Diseño que se aplicará en el sistema será UI ya que las interfaces de la a
 ![](https://www.seoptimer.com/es/blog/wp-content/uploads/2020/06/uiux.png)
 
 Muestras del Diseño implementado en el sistema.
+![](https://i.ibb.co/kV7pxvr/2021-10-28-6.png)
+![](https://i.ibb.co/PjSLJdX/2021-10-28-7.png)
+![](https://i.ibb.co/Ksntbdm/2021-10-28-8.png)
+![](https://i.ibb.co/cvpr5T7/2021-10-28-10.png)
+![](https://i.ibb.co/VTZWmhV/2021-10-28-11.png)
+![](https://i.ibb.co/PQczHKG/2021-10-28-15.png)
+![](https://i.ibb.co/9WnHJ0b/2021-10-28-13.png)
+![](https://i.ibb.co/RPdfM6M/2021-10-28-14.png)
+![](https://i.ibb.co/CVgRbSv/2021-10-28-16.png)
+![](https://i.ibb.co/c1nw1Sk/2021-10-28-17.png)
+![](https://i.ibb.co/w7Hpbmc/2021-10-28-18.png)
+![](https://i.ibb.co/Dbw5688/2021-10-28-19.png)
+![](https://i.ibb.co/Rz3jN3B/2021-10-28-20.png)
+![](https://i.ibb.co/k8wkcNs/2021-10-28-21.png)
+![](https://i.ibb.co/tQPt27P/2021-10-28-23.png)
+![](https://i.ibb.co/Bn11Qwg/2021-10-28-24.png)
+![](https://i.ibb.co/KVg8zB8/2021-10-28-25.png)
+![](https://i.ibb.co/Cvhhv3p/2021-10-28-26.png)
 
-*********************** FOTOS DEL DISEÑO DEL SISTEMA*******************
 
 ## Tecnologías
 En esta sección se definen brevemente las tecnologías a utilizar durante el proceso de desarrollo del proyecto.
