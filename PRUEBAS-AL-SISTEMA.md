@@ -57,3 +57,15 @@ Prueba en registro de usuario
 Validación a registro
 ![](https://i.ibb.co/k8wkcNs/2021-10-28-21.png)
 
+
+Prueba a editar 
+![](https://i.ibb.co/tQPt27P/2021-10-28-23.png)
+
+Validación a prueba
+![](https://i.ibb.co/Bn11Qwg/2021-10-28-24.png)
+
+Prueba a eliminar
+![](https://i.ibb.co/KVg8zB8/2021-10-28-25.png)
+
+Validación a prueba
+![](https://i.ibb.co/Cvhhv3p/2021-10-28-26.png)
