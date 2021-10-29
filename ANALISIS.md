@@ -351,6 +351,7 @@ Objetivos:
 1. 	Assert (afirmar). En el último paso, es el momento de comprobar si los resultados obtenidos son los que se esperaban. Si es así, se valida y se 
         sigue adelante. Si no, se corrige el error hasta que desaparezca.
 ![](https://cdn-bjcjl.nitrocdn.com/HQYXfZvlijlYvwqzOZEqIWtqVqwJebrr/assets/static/optimized/rev-d69c93a/wp-content/uploads/2019/08/Unit-testing-3-A.png)
+
 [ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
 
 ### PRUEBA DE VALIDACION
@@ -359,6 +360,7 @@ Objetivos:
         diseñan para garantizar que: se satisfacen todos los requerimientos de funcionamiento, se logran todas las características de comportamiento, 
         todo el contenido es preciso y se presenta de manera adecuada, se logran todos los requerimientos de rendimiento, la documentación es correcta y 
         se satisfacen la facilidad de uso y otros requerimientos.
+
 [ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
 
 ### PRUEBA DE SISTEMA
