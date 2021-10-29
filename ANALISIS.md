@@ -166,8 +166,30 @@ La capa de servicios de presentación es responsable de:
 1. •	Recibir los resultados del procesamiento de los servicios de negocios
 
 1. •	Presentar estos resultados al usuario
+## DIGRAMAS (UML)
+![](https://i.ibb.co/7gtDwTD/Imagen2.png)
+![](https://i.ibb.co/FwpQ109/Imagen3.png)
 
-**********************DIAGRAMAS DE FLUJO AQUI**************************
+### Actores primarios:
+1. 	Administrador, Vendedor
+1. 	Registrarse Venta
+1. 	Registro Productos
+1. 	Facturación
+1. 	Resultados
+
+![](https://i.ibb.co/5RXCRtF/Imagen4.png)
+![](https://i.ibb.co/YZpBhZF/Imagen5.png)
+
+![](https://i.ibb.co/Kb6TyQj/Whats-App-Image-2021-10-29-at-3-10-09-PM.jpg)
+![](https://i.ibb.co/zQ4mwdk/Whats-App-Image-2021-10-29-at-3-11-23-PM.jpg)
+
+![](https://i.ibb.co/xFjBvDg/Imagen6.png)
+![](https://i.ibb.co/qFRtst3/Imagen7.png)
+![](https://i.ibb.co/HDXcS2c/Imagen8.png)
+![](https://i.ibb.co/f4cCBpJ/Imagen9.png)
+![](https://i.ibb.co/MNB7LDp/Imagen10.png)
+
+
 
 ## Modelo Vista Controlador: 
 Es un patrón de arquitectura de software que separa los datos de una aplicación, la interfaz de usuario y la lógica de control en tres componentes distintos:
@@ -279,16 +301,6 @@ Es el conjunto formal de procesos que, operando sobre una colección de datos es
 1. 	No maneja aplicaciones grandes eficientemente.
 1. 	El acceso a la base de datos distribuida es dependiente del proveedor del software administrador de bases de datos.
 
-*********************MODELO ENTIDAD DE RELACION ****************************
-
-## Diseño interfaz web
-
-****************************DISEÑO DEL SISTEMA*********************************
-
-Donde cada bloque representa específicamente:
-
-****************************rEPRESENTACION DEL SISTEMA******************
-
 # ESTRUCTURA DE MICROSERVICIOS
 ## Estructura del sistema 
 Es un software donde se llevará el registro de las ventas emitiendo de esa manera las facturas correspondientes, 
@@ -308,9 +320,13 @@ Aquí podemos observar que nuestra sistema cuenta con varios servidores y cada u
 
 # Estrategias de pruebas de software
 
-## PRUEBAS
-
 ## PLANTILLAS
+En esta sección se verifico y se miro opciones para ver cual plantilla se acoplaba mejor estéticamente a nuestro sistema y que era lo que seria llamativo para el usuario.
+
+![](https://i.ibb.co/N7Dx4s7/Imagen12.png)
+![](https://i.ibb.co/M9V7zYq/Imagen13.png)
+![](https://i.ibb.co/rHPgbq5/Imagen14.jpg)
+![](https://i.ibb.co/qkCb5ff/Imagen11.png)
 
 ## OBJETIVOS
 
@@ -335,6 +351,7 @@ Objetivos:
 1. 	Assert (afirmar). En el último paso, es el momento de comprobar si los resultados obtenidos son los que se esperaban. Si es así, se valida y se 
         sigue adelante. Si no, se corrige el error hasta que desaparezca.
 ![](https://cdn-bjcjl.nitrocdn.com/HQYXfZvlijlYvwqzOZEqIWtqVqwJebrr/assets/static/optimized/rev-d69c93a/wp-content/uploads/2019/08/Unit-testing-3-A.png)
+[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
 
 ### PRUEBA DE VALIDACION
 1. •	La validación del software se logra a través de una serie de pruebas que demuestran conformidad con los requerimientos.
@@ -342,9 +359,46 @@ Objetivos:
         diseñan para garantizar que: se satisfacen todos los requerimientos de funcionamiento, se logran todas las características de comportamiento, 
         todo el contenido es preciso y se presenta de manera adecuada, se logran todos los requerimientos de rendimiento, la documentación es correcta y 
         se satisfacen la facilidad de uso y otros requerimientos.
+[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
+
 ### PRUEBA DE SISTEMA
 1. Es una serie de diferentes pruebas cuyo propósito principal es ejercitar por completo el sistema basado en computadora.
 1. Aunque cada prueba tenga un propósito diferente, todo él funciona para verificar que los elementos del sistema se hayan integrado de manera adecuada y que se realicen las funciones asignadas.
+
+[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
+
+## CICLO COMPLETO DE PRUEBAS
+![](https://i.ibb.co/gDNNcDD/Imagen15.png)
+
+# RECOMENDACIONES
+1. 	Cada caso de prueba debe definir el resultado de salida esperado.
+1. 	El programador debe evitar probar sus propios programas, ya que desea (consciente o inconscientemente) demostrar que funcionan sin problemas.
+1. 	Se debe inspeccionar a conciencia el resultado de cada prueba, así, poder descubrir posibles síntomas de defectos.
+1. 	Al generar casos de prueba, se deben incluir tanto datos de entrada válidos y esperados como no válidos e inesperados.
+1. 	Las pruebas deben centrarse en dos objetivos (es habitual olvidar el segundo):
+* •	Probar si el software no hace lo que debe hacer
+* •	Probar si el software hace lo que debe hacer, es decir,
+* •	provoca efectos secundarios adversos
+
+1. 	Se deben evitar los casos desechables, es decir, los no documentados ni diseñados con cuidado.
+1. 	No deben hacerse planes de prueba suponiendo que, prácticamente, no hay defectos en los programas y, por lo tanto, dedicando pocos recursos a las              
+        pruebas.
+1. 	La experiencia parece indicar que donde hay un defecto hay otros, es decir, la probabilidad de descubrir nuevos defectos en una parte del 
+        software es proporcional al número de defectos ya descubierto.
+1. 	Las pruebas son una tarea tanto o más creativa que el desarrollo de software. Siempre se han considerado las pruebas como una tarea destructiva y 
+        rutinaria
+# CONCLUSION
+
+En Conclusión, un proyecto de desarrollo de un Sistema de Información comprende varios componentes o pasos llevados a cabo durante la etapa del análisis, el cual ayuda a traducir las necesidades del cliente en un modelo de Sistema que utiliza uno más de los componentes: Software, hardware, personas, base de datos, documentación y procedimientos.
+En una organización o Empresa, el análisis y Diseño de Sistemas, es el proceso de estudiar su Situación con la finalidad de observar cómo trabaja y decidir si es necesario realizar una mejora; el encargado de llevar a cabo estas tareas es el analista de sistemas.
+Antes de comenzar con el desarrollo de cualquier proyecto, se conduce un estudio de Sistemas para detectar todos los detalles de la situación actual de la empresa. La información reunida con este estudio sirve como base para crear varias estrategias de Diseño. Los administradores deciden que estrategias seguir.
+Los Gerentes, empleados y otros usuarios finales que se familiarizan cada vez más con el uso de computadoras están teniendo un papel muy importante en el desarrollo de sistemas.
+Todas las organizaciones son Sistemas que actúan de manera reciproca con su medio ambiente recibiendo entradas y produciendo salidas. Los Sistemas que pueden estar formados por otros Sistemas de denominan subsistemas y funcionan para alcanzar los fines de su Implantación.
+Es por eso por lo que existen varios modelos o métodos para la realización del análisis y diseño de un sistema, lo primero del trabajo fue revisar que es el Análisis y el diseño y posteriormente el autor Kendall, presenta varios modelos que podemos utilizar para la realización y elaboración de un proceso y trabajo exhaustivo y dar solución o respuesta al problema que se ha generado desde la perspectiva del programador y analista.
+
+
+
+
 
 
 
