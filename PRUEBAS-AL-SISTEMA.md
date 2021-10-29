@@ -24,3 +24,36 @@ Validación en login
 Prueba en búsqueda de usuario, para realizar venta
 ![](https://i.ibb.co/Ksntbdm/2021-10-28-8.png)
 
+Prueba en búsqueda de producto
+![](https://i.ibb.co/cvpr5T7/2021-10-28-10.png)
+
+Prueba en generar factura en venta realizada
+![](https://i.ibb.co/VTZWmhV/2021-10-28-11.png)
+
+Validación de venta realizada
+![](https://i.ibb.co/PQczHKG/2021-10-28-15.png)
+
+Prueba en registro de productos
+![](https://i.ibb.co/9WnHJ0b/2021-10-28-13.png)
+
+Validación de registro
+![](https://i.ibb.co/RPdfM6M/2021-10-28-14.png)
+
+Prueba de registro de clientes
+![](https://i.ibb.co/CVgRbSv/2021-10-28-16.png)
+
+Validación en registro 
+![](https://i.ibb.co/c1nw1Sk/2021-10-28-17.png)
+
+Prueba a registro de proveedores
+![](https://i.ibb.co/w7Hpbmc/2021-10-28-18.png)
+
+Validación en registro
+![](https://i.ibb.co/Dbw5688/2021-10-28-19.png)
+
+Prueba en registro de usuario
+![](https://i.ibb.co/Rz3jN3B/2021-10-28-20.png)
+
+Validación a registro
+![](https://i.ibb.co/k8wkcNs/2021-10-28-21.png)
+
