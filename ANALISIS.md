@@ -105,6 +105,7 @@ Es la sigla que representa Hypertext Pre-Processor. Es un lenguaje gratuito y mu
 
 ### HTML: 
 Es la sigla que representa HyperText Markup Language. Es un lenguaje de marcado que permite la elaboración de páginas webs.
+
 ![](https://www.agentur-kreativdenker.de/wp-content/uploads/2020/10/Was-ist-HTML-5.jpg)
 
 ### JavaScript: 
