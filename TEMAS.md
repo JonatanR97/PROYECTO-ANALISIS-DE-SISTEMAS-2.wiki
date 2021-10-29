@@ -5,7 +5,6 @@
 # Diseño ui 
 # Estructura de Microservicios
 # Estrategias de Prueba de Software
-   ## -Pruebas
    ## -Plantillas 
    ## -Objetivos 
    ## - Visión General
