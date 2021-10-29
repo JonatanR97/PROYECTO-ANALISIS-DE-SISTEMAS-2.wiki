@@ -67,7 +67,6 @@ Validación a prueba
 Prueba a eliminar
 ![](https://i.ibb.co/KVg8zB8/2021-10-28-25.png)
 
-
-
 Validación a prueba
+
 ![](https://i.ibb.co/Cvhhv3p/2021-10-28-26.png)
