@@ -290,4 +290,43 @@ Aquí podemos observar que nuestra sistema cuenta con varios servidores y cada u
 
 # Estrategias de pruebas de software
 
+## PRUEBAS
+
+## PLANTILLAS
+
+## OBJETIVOS
+
+La prueba de software es un elemento crítico para la garantía del correcto funcionamiento del software.
+Objetivos:
+1. •	Detectar defectos en el software.
+1. •	Verificar la integración adecuada de los componentes.
+1. •	Verificar que todos los requisitos se han implementado correctamente.
+1. •	Identificar y asegurar que los defectos encontrados se han corregido antes de entregar el software al cliente.
+1. •	Diseñar casos de prueba que sistemáticamente saquen a la luz diferentes clases de errores, haciéndolo con la menor cantidad de tiempo y esfuerzo.
+
+## VISION GENERAL
+
+### PRUEBAS DE UNIDAD
+1. •	Se centra los esfuerzos en la unidad más pequeña del diseño de software: el componente o modulo.
+1. •	Se enfocan en la lógica de procesamiento interno y de las estructuras de datos dentro de la frontera de un componente.
+1. •	Se realiza en paralelo para múltiples componentes.
+### Las 3 A’s del unit testing
+1. Para llevar a cabo buenas pruebas unitarias, deben estar estructuradas siguiendo las tres A’s del Unit Testing. Se trata de un concepto fundamental respecto a este tipo de pruebas, que describe un proceso compuesto de tres pasos.
+1. 	Arrange (organizar). Es el primer paso de las pruebas unitarias. En esta parte se definen los requisitos que debe cumplir el código.
+1. 	Act (actuar). Es el paso intermedio de las pruebas, el momento de ejecutar el test que dará lugar a los resultados que deberás analizar.
+1. 	Assert (afirmar). En el último paso, es el momento de comprobar si los resultados obtenidos son los que se esperaban. Si es así, se valida y se 
+        sigue adelante. Si no, se corrige el error hasta que desaparezca.
+![](https://cdn-bjcjl.nitrocdn.com/HQYXfZvlijlYvwqzOZEqIWtqVqwJebrr/assets/static/optimized/rev-d69c93a/wp-content/uploads/2019/08/Unit-testing-3-A.png)
+
+### PRUEBA DE VALIDACION
+1. •	La validación del software se logra a través de una serie de pruebas que demuestran conformidad con los requerimientos.
+1. •	Un plan de prueba subraya las clases de pruebas que se van a realizar y un procedimiento de prueba define casos de prueba específicos que se 
+        diseñan para garantizar que: se satisfacen todos los requerimientos de funcionamiento, se logran todas las características de comportamiento, 
+        todo el contenido es preciso y se presenta de manera adecuada, se logran todos los requerimientos de rendimiento, la documentación es correcta y 
+        se satisfacen la facilidad de uso y otros requerimientos.
+### PRUEBA DE SISTEMA
+1. Es una serie de diferentes pruebas cuyo propósito principal es ejercitar por completo el sistema basado en computadora.
+1. Aunque cada prueba tenga un propósito diferente, todo él funciona para verificar que los elementos del sistema se hayan integrado de manera adecuada y que se realicen las funciones asignadas.
+
+
 
