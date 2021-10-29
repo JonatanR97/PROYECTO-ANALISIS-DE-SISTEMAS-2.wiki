@@ -1,6 +1,5 @@
 
 ***
-![](https://i.ibb.co/gDNNcDD/Imagen15.png)
 
 # Plan de Desarrollo de Software
 ## Introducción
@@ -399,6 +398,8 @@ Los Gerentes, empleados y otros usuarios finales que se familiarizan cada vez m�
 Todas las organizaciones son Sistemas que actúan de manera reciproca con su medio ambiente recibiendo entradas y produciendo salidas. Los Sistemas que pueden estar formados por otros Sistemas de denominan subsistemas y funcionan para alcanzar los fines de su Implantación.
 Es por eso por lo que existen varios modelos o métodos para la realización del análisis y diseño de un sistema, lo primero del trabajo fue revisar que es el Análisis y el diseño y posteriormente el autor Kendall, presenta varios modelos que podemos utilizar para la realización y elaboración de un proceso y trabajo exhaustivo y dar solución o respuesta al problema que se ha generado desde la perspectiva del programador y analista.
 
+
+***
 
 
 
