@@ -1,4 +1,10 @@
+
+***
+
 # PRUEBAS DE UNIDAD
+
+***
+
 DATOS DE RESPUESTA DE ARBOL DE RESULTADOS
 ![](https://i.ibb.co/YW2qFJY/Imagen1.png)
 
@@ -15,6 +21,9 @@ RESULTADO DE PRUEBAS DE ARBOL PRINCIPAL
 ***
 
 # PRUEBAS DE VALIDACIÓN
+
+***
+
 Prueba de ingreso
 ![](https://i.ibb.co/kV7pxvr/2021-10-28-6.png)
 
