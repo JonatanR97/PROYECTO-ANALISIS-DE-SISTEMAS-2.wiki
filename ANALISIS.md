@@ -158,6 +158,17 @@ Es una plataforma gratuita y multiplataforma para la gestión de base de datos M
 Es una biblioteca multiplataforma o conjunto de herramientas de código abierto para diseño de sitios y aplicaciones web.
 ![](http://miracomohacerlo.com/wp-content/uploads/2021/02/bootstrap-illustration.jpg)
 
+### Apache Jmeter: 
+JMeter es una herramienta de testing cuyas funcionalidades se pueden resumir en tres:
+1. •	Diseñar un testplan, esto es, generar un fichero. jmx
+1. •	Ejecutar un testplan
+1. •	Ver de distintas formas los resultados de la ejecución de un testplan (vía listeners)
+Para diseñar un testplan, JMeter dispone de una interfaz GUI a modo de diseñador, en la que el tester puede ir agregando componentes de manera visual, y ejecutar los componentes agregados, viendo el resultado. Una vez finalizado el diseño del testplan, la herramienta permite grabar este como un fichero. jmx.
+
+![](https://www.programaenlinea.net/wp-content/uploads/2020/07/jmeter.png)
+![](https://www.arquitecturajava.com/wp-content/uploads/00118.gif)
+
+
 La capa de servicios de presentación es responsable de:
 1. •	Obtener información de usuario.
 
