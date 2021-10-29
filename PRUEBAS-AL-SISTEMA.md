@@ -1,7 +1,7 @@
 
 ***
 
-**# PRUEBAS DE UNIDAD**
+# PRUEBAS DE UNIDAD**
 
 ***
 
@@ -20,7 +20,7 @@ RESULTADO DE PRUEBAS DE ARBOL PRINCIPAL
 
 ***
 
-# ****PRUEBAS DE VALIDACIÓN
+# PRUEBAS DE VALIDACIÓN
 
 ***
 
@@ -83,6 +83,44 @@ Validación a prueba
 
 ***
 
-# ****PRUEBAS DE SISTEMA
+# PRUEBAS DE SISTEMA
 
 ***
+
+GRAFICAS DEL PRUEBA DEL SISTEMA
+RESULTADO DE GRAFICA TEST DE RENDIMIENTO MEDIA
+
+![](https://i.ibb.co/rxJDLNs/Imagen1.png)
+![](https://i.ibb.co/Htd32nw/Imagen2.png)
+
+RESULTADO DE GRAFICA DE DISTRIFUCION(ALFA)
+
+![](https://i.ibb.co/cLffqC6/Imagen3.png)
+
+RESULTADO DE GRAFICA GENERAL
+
+![](https://i.ibb.co/BzDvGbj/Imagen4.png)
+
+RESULTADO DE GRAFICA DE DATOS
+
+![](https://i.ibb.co/F3NDjqX/Imagen5.png)
+
+RESULTADO DE GRAFICA DE MEDIA
+
+![](https://i.ibb.co/7QPkx06/Imagen6.png)
+
+RESULTADO DE GRAFICA MEDIANA
+
+![](https://i.ibb.co/x8L3nLF/Imagen7.png)
+
+RESULTADO DE GRAFICA DE DESVIACION 
+
+![](https://i.ibb.co/3NRZ8DL/Imagen8.png)
+
+RESULTADO DE GRAFICA DE RENDIMIENTO
+
+![](https://i.ibb.co/F7mGRw7/Imagen9.png)
+
+
+***
+
