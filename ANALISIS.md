@@ -372,7 +372,7 @@ Objetivos:
         todo el contenido es preciso y se presenta de manera adecuada, se logran todos los requerimientos de rendimiento, la documentación es correcta y 
         se satisfacen la facilidad de uso y otros requerimientos.
 
-[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
+[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-validaci%C3%93n)
 
 ### PRUEBA DE SISTEMA
 1. Es una serie de diferentes pruebas cuyo propósito principal es ejercitar por completo el sistema basado en computadora.
