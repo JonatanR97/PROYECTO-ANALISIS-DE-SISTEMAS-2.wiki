@@ -378,7 +378,7 @@ Objetivos:
 1. Es una serie de diferentes pruebas cuyo propósito principal es ejercitar por completo el sistema basado en computadora.
 1. Aunque cada prueba tenga un propósito diferente, todo él funciona para verificar que los elementos del sistema se hayan integrado de manera adecuada y que se realicen las funciones asignadas.
 
-[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-unidad)
+[ESTE LINK LO DIRECCIONA A LA ACTIVIDAD ESPECIFICA](https://github.com/JonatanR97/PROYECTO-ANALISIS-DE-SISTEMAS-2/wiki/PRUEBAS-AL-SISTEMA#pruebas-de-sistema)
 
 ## CICLO COMPLETO DE PRUEBAS
 ![](https://i.ibb.co/gDNNcDD/Imagen15.png)
